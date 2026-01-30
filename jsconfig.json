@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "checkJs": false,
+    "types": []
+  },
+  "typeAcquisition": {
+    "enable": false
+  },
+  "include": ["src"]
+}
